@@ -1,6 +1,6 @@
 # UniSpend Wiki
 
-Current Build: http://lovelace.caslab.queensu.ca:8080/
+Current Build: no server is actively running the web app
 
 This project is a C++ student budgeting web application developed using the Wt library. It was created in an agile team for the course requirements of CISC320 at Queen's University.
 
