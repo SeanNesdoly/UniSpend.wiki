@@ -1,5 +1,7 @@
 # UniSpend Wiki
 
+This project is a C++ student budgeting web application developed using the Wt library. It was created in an agile team for the course requirements of CISC320 at Queen's University.
+
 ### Team Lovelace Members
 * Sean Nesdoly
 * Rony Besprozvanny 
