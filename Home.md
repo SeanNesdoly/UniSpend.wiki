@@ -2,6 +2,8 @@
 
 This project is a C++ student budgeting web application developed using the Wt library. It was created in an agile team for the course requirements of CISC320 at Queen's University.
 
+Current Build: http://lovelace.caslab.queensu.ca:8080/
+
 ### Team Lovelace Members
 * Sean Nesdoly
 * Rony Besprozvanny 
